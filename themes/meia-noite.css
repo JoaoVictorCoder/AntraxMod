@@ -1,0 +1,23 @@
+/*
+ * @name Meia-noite
+ * @description Escuro com tom azulado, mais suave para os olhos que o cinza padrão.
+ * @author AntraxMod
+ * @titlebar #0b1020
+ */
+:root.dark {
+    --background: oklch(15% 0.025 265) !important;
+    --card: oklch(18% 0.028 265) !important;
+    --popover: oklch(19% 0.03 265) !important;
+    --sidebar: oklch(13% 0.025 265) !important;
+    --secondary: oklch(23% 0.03 265) !important;
+    --muted: oklch(23% 0.03 265) !important;
+    --muted-foreground: oklch(72% 0.02 265) !important;
+    --accent: oklch(26% 0.04 265) !important;
+    --sidebar-accent: oklch(26% 0.04 265) !important;
+    --border: oklch(27% 0.03 265) !important;
+    --sidebar-border: oklch(27% 0.03 265) !important;
+    --input: oklch(30% 0.03 265) !important;
+}
+:root.dark .bg-\[\#0b0b0b\] {
+    background-color: #0b1020 !important;
+}

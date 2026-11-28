@@ -1,0 +1,38 @@
+/*
+ * @name AMOLED
+ * @description Preto puro em tudo. Economiza bateria em telas OLED e deixa o contraste máximo.
+ * @author AntraxMod
+ * @titlebar #000000
+ */
+:root.dark {
+    --background: #000 !important;
+    --card: #050505 !important;
+    --popover: #0a0a0a !important;
+    --sidebar: #000 !important;
+    --secondary: #101010 !important;
+    --muted: #101010 !important;
+    --muted-foreground: oklch(66% 0 0) !important;
+    --accent: oklch(0.17 0.025 var(--accent-hue)) !important;
+    --sidebar-accent: oklch(0.17 0.025 var(--accent-hue)) !important;
+    --border: #1a1a1a !important;
+    --sidebar-border: #1a1a1a !important;
+    --input: #262626 !important;
+}
+
+/* Barra de título do app (o site usa #0b0b0b fixo) */
+:root.dark .bg-\[\#0b0b0b\] {
+    background-color: #000 !important;
+}
+
+/* Barras de rolagem discretas */
+:root.dark ::-webkit-scrollbar { width: 10px; height: 10px; }
+:root.dark ::-webkit-scrollbar-track { background: transparent; }
+:root.dark ::-webkit-scrollbar-thumb {
+    background: #1f1f1f;
+    border-radius: 99px;
+    border: 3px solid transparent;
+    background-clip: padding-box;
+}
+:root.dark ::-webkit-scrollbar-thumb:hover { background-color: #2e2e2e; }
+
+::selection { background: color-mix(in oklch, var(--brand) 45%, transparent); }

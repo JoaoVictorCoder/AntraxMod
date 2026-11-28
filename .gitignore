@@ -1,0 +1,9 @@
+# Cópia do app original do Antrax: código de terceiros, não publicar
+backup/
+
+# Configuração pessoal de cada usuário (criada automaticamente)
+config.json
+
+# Logs de teste
+*.log
+*.log.err
